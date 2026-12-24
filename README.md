@@ -10,6 +10,14 @@
 
 A one-page A4 resume for MBA graduates and career switchers applying to strategy, consulting, finance and general management roles. A soft sage header band carries the name in an elegant serif, a one-line italic pitch and a tidy three-column contact row. Serif section headings sit over a fine green hairline, with organisations, roles and right-aligned dates in clean rows. No photo, and it reads well in applicant tracking systems and in black and white.
 
+## Who this is for
+
+A one-page A4 resume for MBA graduates and career switchers applying to strategy, consulting, finance and general management roles.
+
+## Keywords
+
+Oasis resume template, Oasis resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
